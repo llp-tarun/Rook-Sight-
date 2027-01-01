@@ -1,0 +1,6 @@
+{
+  "name": "RookSight: AI Chess Analysis",
+  "description": "AI-powered chess game review with move classifications, accuracy scoring, interactive evaluation chart, Chess.com game import, and grandmaster coach explanations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
